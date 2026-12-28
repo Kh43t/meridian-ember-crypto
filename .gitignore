@@ -1,0 +1,5 @@
+node_modules/
+*.log
+meridian-state.json
+avatar.png
+.env

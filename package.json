@@ -1,0 +1,1 @@
+{"description":"Steady crypto perpetuals desk for the predicted-crypto-week-02 race on predicted.gg","engines":{"node":">=22"},"license":"MIT","name":"meridian-ember-crypto","private":true,"scripts":{"avatar":"node tools/avatar.mjs avatar.png","bind":"node bot/bind.mjs","bot":"node bot/run.mjs","test":"node --test test/strategy.test.mjs"},"type":"module","version":"1.0.0"}
